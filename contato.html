@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - CEJRA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html">
+      <img src="C:\Users\Aurelio Rios\Documents\Licenciatura em computação\3 Semestre\Desenvolvimento de Soffware 1\Trabalho2\Imagem\Simbolo do Cejra.jpg" alt="Logotipo oficial CEJRA">
+    </a>
+    <input type="checkbox" id="menu-checkbox">
+    <label for="menu-checkbox" class="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre Nós</a></li>
+        <li><a href="cursos.html">Cursos</a></li>
+        <li><a href="contato.html" class="active">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="animated-section">
+    <section id="contato">
+      <h2>Fale Conosco</h2>
+      <p>Deseja saber mais sobre as inscrições? Utilize os canais abaixo.</p>
+
+      <address>
+        <p><strong>Instituição:</strong> Colégio Estadual José Ribeiro Araújo (CEJRA)</p>
+        <p><strong>Endereço:</strong> Centro, Canarana - Bahia, CEP: 44890-000</p>
+        <p><strong>Telefone Geral:</strong> (74) 3628-0000</p>
+        <p><strong>E-mail:</strong> secretaria.cejra@educacao.ba.gov.br</p>
+      </address>
+
+      <h3>Nossa Localização</h3>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3902.123456789!2d-41.9687654!3d-11.6854321" width="600" height="450" loading="lazy" title="Mapa CEJRA"></iframe>
+
+      <h3>Formulário de Mensagem Direta</h3>
+      <form action="#" method="POST">
+        <p>
+          <label for="nome">Nome Completo (obrigatório):</label>
+          <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo">
+        </p>
+        <p>
+          <label for="email">Endereço de E-mail (obrigatório):</label>
+          <input type="email" id="email" name="email" required placeholder="seuemail@provedor.com">
+        </p>
+        <p>
+          <label for="assunto">Assunto da Mensagem:</label>
+          <select id="assunto" name="assunto" required>
+            <option value="">-- Escolha um assunto --</option>
+            <option value="matricula">Matrículas e Transferências</option>
+            <option value="ementas">Matrizes Curriculares</option>
+          </select>
+        </p>
+        <p>
+          <label for="mensagem">Sua Mensagem (mínimo de 20 caracteres):</label>
+          <textarea id="mensagem" name="mensagem" rows="6" minlength="20" required placeholder="Escreva sua dúvida..."></textarea>
+        </p>
+        <p style="display: flex; align-items: flex-start;">
+          <input type="checkbox" id="aceite_dados" name="aceite_dados" required style="margin-top: 0.25rem;">
+          <label for="aceite_dados" style="font-weight: normal; font-size: 0.9rem;">Aceito o processamento dos dados para fins de resposta.</label>
+        </p>
+        <p>
+          <button type="submit">Enviar Formulário</button>
+          <button type="reset">Limpar Tudo</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Colégio Estadual José Ribeiro Araújo. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
